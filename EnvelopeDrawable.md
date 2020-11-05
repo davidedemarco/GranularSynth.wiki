@@ -1,0 +1,1 @@
+# EnvelopeDrawable class
