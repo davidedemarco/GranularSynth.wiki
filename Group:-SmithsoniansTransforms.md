@@ -1,4 +1,7 @@
 # Group: SmithsoniansTransforms
+These modules are written in c and are taken from [this software](https://www.cfa.harvard.edu/~spaine/am/) developed by the Harvard-Smithsonian center for astrophysics. [A public repository](https://github.com/waddafunk/Smithsonians_Discrete_Hilbert_Fourier_Hartley_Transforms) 
+containing only the ready-to-drop transforms implementation will hopefully be mantained and documented.
+
 
 [**Grana/Source/Smithsonians_Discrete_Hilbert_Fourier_Hartley_transform/am_sysdep.h**](https://github.com/davedema/GranularSynth/blob/master/Grana/Source/Smithsonians_Discrete_Hilbert_Fourier_Hartley_Transforms/am_sysdep.h)
  from the authors of the module: 
