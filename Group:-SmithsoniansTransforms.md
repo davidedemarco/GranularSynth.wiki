@@ -3,8 +3,8 @@ These modules are written in c and are taken from [this software](https://www.cf
 containing only the ready-to-drop transforms implementation will hopefully be mantained and documented.
 
 
-[**Grana/Source/Smithsonians_Discrete_Hilbert_Fourier_Hartley_transform/am_sysdep.h**](https://github.com/davedema/GranularSynth/blob/master/Grana/Source/Smithsonians_Discrete_Hilbert_Fourier_Hartley_Transforms/am_sysdep.h)
- from the authors of the module: 
+In the module [**Grana/Source/Smithsonians_Discrete_Hilbert_Fourier_Hartley_transform/am_sysdep.h**](https://github.com/davedema/GranularSynth/blob/master/Grana/Source/Smithsonians_Discrete_Hilbert_Fourier_Hartley_Transforms/am_sysdep.h)
+ you can override the default processor data cache size to further improve FFTs and FHTs performances, as written by the authors: 
 
 * For optimum performance, the default processor data cache size
  settings here can be overridden by target-specific definitions
