@@ -32,4 +32,4 @@
 [FreqTimeDrawable]: https://github.com/davedema/GranularSynth/wiki/FreqTimeDrawable
 [KnobSection]: https://github.com/davedema/GranularSynth/wiki/KnobSection
 [SpectrumDrawable]: https://github.com/davedema/GranularSynth/wiki/SpectrumDrawable
-[WaveformDrawable]: WaveformDrawable class
+[WaveformDrawable]: https://github.com/davedema/GranularSynth/wiki/WaveformDrawable
